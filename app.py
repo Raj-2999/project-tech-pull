@@ -10,3 +10,6 @@ print("the subtraction is:",a-b)
 
 
 print("the pproduct is:", a*b)
+
+
+print("the division is:", a/b)
