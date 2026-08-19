@@ -5,3 +5,8 @@ print("the sum is :", a+b)
 
 
 print("the subtraction is:",a-b)
+
+
+
+
+print("the pproduct is:", a*b)
